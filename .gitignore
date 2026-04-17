@@ -1,0 +1,21 @@
+# Frontend
+uni/node_modules/
+uni/dist/
+uni/.env
+uni/.env.local
+
+# Backend
+backend/build/
+backend/.gradle/
+backend/.env
+
+# Seed files with potential sensitive data
+# (keep seed.sql for reference but note it contains no passwords)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
